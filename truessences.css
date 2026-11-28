@@ -19,7 +19,6 @@ body {
     padding: 20px; 
 } 
 
-/* Header Section */ 
 header { 
     display: flex; 
     align-items: center; 
@@ -46,7 +45,7 @@ header {
 .brand-title { 
     font-size: 2rem; 
     font-weight: bold; 
-    color: #6e8b75; 
+    color: #6f4a98; 
     letter-spacing: 1px; 
 } 
 
@@ -55,7 +54,6 @@ header {
     color: #2c3531; 
 } 
 
-/* Navigation Bar */ 
 nav { 
     background-color: #6e8b75; 
     margin: 15px 0; 
@@ -82,7 +80,6 @@ nav a:hover {
     border-radius: 4px; 
 } 
 
-/* Main Content */ 
 .hero-section img { 
     width: 100%; 
     height: 320px; 
@@ -100,7 +97,7 @@ nav a:hover {
     margin: 25px 0; 
     padding: 15px; 
     background-color: #fffaf5; 
-    border-left: 4px solid #6f4a98; 
+    border-left: 4px solid #d6b9f8; 
 } 
 
 .intro-heading { 
@@ -108,15 +105,15 @@ nav a:hover {
 } 
 
 .intro-heading h1 { 
-    font-size: 1.75rem; 
-    color: #6f4a98; 
+    font-size: 1.8rem; 
+    color: #d6b9f8; 
+    line-height: 1.3;
 } 
 
 .intro-text { 
     flex: 2; 
 } 
 
-/* 3-Column Product Showcase */ 
 .product-grid { 
     display: flex; 
     justify-content: space-between; 
@@ -142,11 +139,17 @@ nav a:hover {
 
 .product-card h2 { 
     font-size: 1.25rem; 
-    color: #6e8b75; 
+    color: #6f4a98; 
     margin-bottom: 8px; 
 } 
 
-/* Footer */
+.product-card h2,
+.product-card h3 {
+    font-size: 1.25rem;
+    color: #6f4a98;
+    margin-bottom: 8px;
+}
+
 footer { 
     border-top: 2px solid #e6dfd5; 
     padding-top: 15px; 
@@ -167,4 +170,67 @@ footer a {
 
 footer a:hover { 
     text-decoration: underline; 
+}
+
+
+
+.table-section { 
+    margin: 25px 0; 
+    padding: 15px; 
+    background-color: #fffaf5; 
+    border: 1px solid #dfd8ce; 
+} 
+
+.table-section h2,
+.table-section h3 { 
+    font-size: 1.5rem; 
+    color: #d6b9f8; 
+    margin-bottom: 8px; 
+} 
+
+.table-section p { 
+    margin-bottom: 15px; 
+    color: #2c3531; 
+} 
+
+.creations-table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    background-color: #ffffff; 
+    border: 1px solid #dfd8ce; 
+} 
+
+.creations-table th { 
+    background-color: #6e8b75; 
+    color: #ffffff; 
+    text-align: left; 
+    padding: 12px 14px; 
+    font-size: 1rem; 
+} 
+
+.creations-table td { 
+    padding: 12px 14px; 
+    border-bottom: 1px solid #e6dfd5; 
+    color: #2c3531; 
+} 
+
+.creations-table tr:nth-child(even) { 
+    background-color: #fffaf5; 
+} 
+
+.creations-table tr:hover { 
+    background-color: #f3ede4; 
+} 
+footer a { 
+    color: #6e8b75; 
+    text-decoration: none; 
+    font-weight: bold; 
+} 
+
+footer a:hover { 
+    color: #6e8b75; 
+    text-decoration: underline; 
+}
+.creations-intro h2 {
+    color: #d6b9f8;
 }
